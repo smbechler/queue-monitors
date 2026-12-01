@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-11-27T21:51:22.170006+00:00",
-  "source_last_updated": "11/26/2026",
+  "captured_at": "2026-12-01T03:40:22.454541+00:00",
+  "source_last_updated": "11/30/2026",
   "source_url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
   "projects": [
     {
@@ -10482,7 +10482,7 @@
       "State": "OK",
       "TO at POI": "AEP",
       "In-Service Date": "8/1/2028",
-      "Commercial Operation Date": "12/1/2028",
+      "Commercial Operation Date": "12/31/2029",
       "Cessation Date": null,
       "Original Generator Commercial Op Date": null,
       "Capacity": "135",
@@ -10497,7 +10497,7 @@
       "Substation or Line": "Catoosa - Owasso 88th 138 kV line",
       "Request Received": "10/2/2023",
       "Date Withdrawn": null,
-      "Status": "IA PENDING",
+      "Status": "IA FULLY EXECUTED/ON SCHEDULE",
       "JTIQ Participant": "N/A",
       "JTIQ Commitment": null,
       "Cause of Delay": null,
