@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T14:15:53.733420+00:00",
+  "captured_at": "2026-12-03T18:35:12.580368+00:00",
   "source_url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718482.xlsx",
   "projects": [
     {
@@ -2402,7 +2402,7 @@
       "Transmission Owner": "Ameren Illinois",
       "County": "Scott",
       "State": "IL",
-      "Study Cycle": "TBD",
+      "Study Cycle": "ERAS Quarterly Study Period 6",
       "Service Type": "NRIS",
       "POI Name": "Ballard Substation 138kV",
       "Max Summer MW": 172.5,
@@ -2416,7 +2416,7 @@
       "MW Range of Need": "100-200",
       "Location of Need": "Scott County LRZ 4",
       "Carve Out Requested": "Retail Choice",
-      "Non-Confidential Summary": "Alsey Solar, LLC proposes a 169 MW solar project (Alsey Solar) in Scott County, Indiana to serve an incremental large load located in Scott County, Indiana.",
+      "Non-Confidential Summary": "Alsey Solar, LLC proposes a 169 MW solar project (Alsey Solar) in Scott County, IL to serve an incremental large load located in Scott County, IL.",
       "": null,
       "id": "100601"
     }
