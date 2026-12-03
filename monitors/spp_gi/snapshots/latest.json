@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-02T11:39:10.109149+00:00",
-  "source_last_updated": "12/1/2026",
+  "captured_at": "2026-12-03T15:43:01.405400+00:00",
+  "source_last_updated": "12/2/2026",
   "source_url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
   "projects": [
     {
@@ -10242,7 +10242,7 @@
       "State": "KS",
       "TO at POI": "WERE",
       "In-Service Date": "8/30/2030",
-      "Commercial Operation Date": "12/31/2030",
+      "Commercial Operation Date": "10/31/2031",
       "Cessation Date": null,
       "Original Generator Commercial Op Date": null,
       "Capacity": "300",
@@ -10257,7 +10257,7 @@
       "Substation or Line": "Jeffery Energy Center 345 kV Substation",
       "Request Received": "10/2/2023",
       "Date Withdrawn": null,
-      "Status": "IA PENDING",
+      "Status": "IA FULLY EXECUTED/ON SCHEDULE",
       "JTIQ Participant": "N/A",
       "JTIQ Commitment": null,
       "Cause of Delay": null,
