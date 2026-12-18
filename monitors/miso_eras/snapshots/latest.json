@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T20:53:57.438206+00:00",
+  "captured_at": "2026-12-18T20:54:57.964103+00:00",
   "source_url": "https://cdn.misoenergy.org/ERAS%20Interconnection%20Requests718482.xlsx",
   "projects": [
     {
@@ -1648,7 +1648,7 @@
     {
       "Project Number": "E0054",
       "Application ID": 100196,
-      "GIA Status": null,
+      "GIA Status": "Executed",
       "Interconnection Customer": "Hallador Power Company",
       "Request Status": "Active",
       "Order Submitted": 54,
@@ -1898,10 +1898,10 @@
       "Application ID": 100381,
       "GIA Status": null,
       "Interconnection Customer": "D/B/A Missouri Electric Commission",
-      "Request Status": "Active",
+      "Request Status": "Withdrawn",
       "Order Submitted": 62,
       "Submission Time": "2026-04-10-20:21",
-      "Date Withdrawn": null,
+      "Date Withdrawn": "2026-11-19T00:00:00",
       "Application In Service Date": "2029-04-01T00:00:00",
       "Transmission Owner": "Ameren Missouri",
       "County": "Marion",
