@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-23T19:29:44.697896+00:00",
-  "source_last_updated": "12/17/2026",
+  "captured_at": "2026-12-24T19:26:53.898205+00:00",
+  "source_last_updated": "12/23/2026",
   "source_url": "https://opsportal.spp.org/Studies/GenerateActiveCSV",
   "projects": [
     {
@@ -3282,7 +3282,7 @@
       "Capacity": "158",
       "MAX Summer MW": "158",
       "MAX Winter MW": "158",
-      "Service Type": "ER/NR",
+      "Service Type": "ER",
       "Requested Maximum Injection Capability (MW)": "0",
       "Requested Network Resource Deliverability (MW)": "0",
       "Nameplate Capacity": "0",
@@ -3294,10 +3294,10 @@
       "Status": "IA PENDING",
       "JTIQ Participant": "N/A",
       "JTIQ Commitment": null,
-      "Project Classification": null,
-      "Balancing Authority": null,
-      "Planned Megawatts": null,
-      "Unplanned Megawatts": null,
+      "Project Classification": "Unplanned",
+      "Balancing Authority": "East",
+      "Planned Megawatts": "0.000",
+      "Unplanned Megawatts": "0.000",
       "Cause of Delay": null,
       "id": "GEN-2026-SR14"
     },
